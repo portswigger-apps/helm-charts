@@ -22,6 +22,9 @@ spec:
       - Portswigger-Ai-License-Allocation-Number
       - Portswigger-Ai-License-Type
       - Portswigger-Ai-Customer-Reference
+      - Portswigger-Ai-License-Product-Id
+      - Portswigger-Ai-Caller-Segment
+      - Portswigger-Ai-Execution-Permissions
       {{- end }}
 {{- end }}
 {{- end }}

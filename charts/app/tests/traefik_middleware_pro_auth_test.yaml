@@ -71,6 +71,9 @@ tests:
               - Portswigger-Ai-License-Allocation-Number
               - Portswigger-Ai-License-Type
               - Portswigger-Ai-Customer-Reference
+              - Portswigger-Ai-License-Product-Id
+              - Portswigger-Ai-Caller-Segment
+              - Portswigger-Ai-Execution-Permissions
 
   - it: should fail when proAuth is enabled but version is unset
     set:
